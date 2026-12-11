@@ -1,0 +1,9 @@
+[submodule "heimdall-nft-server"]
+	path = heimdall-nft-server
+	url = https://github.com/applied-crypto/heimdall-nft-server.git
+	branch = main
+
+[submodule "sfnfts"]
+	path = sfnfts
+	url = https://github.com/applied-crypto/sfnfts.git
+	branch = main
